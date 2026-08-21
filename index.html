@@ -1,63 +1,58 @@
 <!doctype html>
 <html lang="uz">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<meta name="theme-color" content="#070a10">
+<meta name="theme-color" content="#070b12">
 <title>Mixxed Save Arcade</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="app">
+<div id="app">
 <header class="topbar">
   <div class="brand-wrap">
     <div class="logo">M</div>
     <div><div class="brand">MIXXED SAVE</div><div class="sub">ARCADE</div></div>
   </div>
-  <div class="xp">⚡ <b id="score">0</b> <small>XP</small></div>
+  <div class="xp">⚡ <b id="xp">0</b> <small>XP</small></div>
 </header>
 
-<main>
 <section id="home" class="screen active">
   <div class="hero">
-    <div class="eyebrow">DAILY ARCADE</div>
-    <div class="hero-title">O'ynang. Rekordni yangilang.</div>
-    <div class="hero-sub">Tezkor o'yinlar, yuqori score va yangi rekordlar.</div>
-    <div class="hero-stats">
-      <div><b id="gamesPlayed">0</b><span>O'yin</span></div>
-      <div><b id="bestScore">0</b><span>Rekord</span></div>
-      <div><b id="level">1</b><span>Level</span></div>
+    <div class="eyebrow">PHASER ARCADE ENGINE</div>
+    <h1>O'ynang. Rekordni yangilang.</h1>
+    <p>Mobil uchun optimallashtirilgan mini-o'yinlar va realroq fizika.</p>
+    <div class="stats">
+      <div><b id="played">0</b><span>O'yin</span></div>
+      <div><b id="best">0</b><span>Rekord</span></div>
+      <div><b id="lvl">1</b><span>Level</span></div>
     </div>
   </div>
-
-  <div class="section-head">
-    <div><b>O'yinlar</b><span>Tanlang va boshlang</span></div>
-    <div class="live"><i></i> LIVE</div>
-  </div>
-
+  <div class="section-title"><div><b>Mini Games</b><small>Yangi versiya</small></div><span class="live">● LIVE</span></div>
   <div class="grid">
-    <button class="game-card purple" data-game="snake"><span class="card-icon">🐍</span><b>Snake</b><small>Classic arcade</small><em>PLAY →</em></button>
-    <button class="game-card blue" data-game="flappy"><span class="card-icon">🪽</span><b>Flappy</b><small>To'siqlardan o'ting</small><em>PLAY →</em></button>
-    <button class="game-card pink" data-game="memory"><span class="card-icon">🧠</span><b>Memory</b><small>Juftliklarni toping</small><em>PLAY →</em></button>
-    <button class="game-card orange" data-game="breakout"><span class="card-icon">🧱</span><b>Breakout</b><small>G'ishtlarni sindiring</small><em>PLAY →</em></button>
-    <button class="game-card gold" data-game="2048"><span class="card-icon">🔢</span><b>2048</b><small>Sonlarni birlashtiring</small><em>PLAY →</em></button>
-    <button class="game-card red" data-game="aim"><span class="card-icon">🎯</span><b>Aim Rush</b><small>Tezlikni sinang</small><em>PLAY →</em></button>
-    <button class="game-card cyan" data-game="color"><span class="card-icon">🎨</span><b>Color Rush</b><small>Rangni toping</small><em>NEW →</em></button>
-    <button class="game-card green" data-game="runner"><span class="card-icon">🏃</span><b>Neon Runner</b><small>To'siqlardan sakrang</small><em>NEW →</em></button>
+    <button class="card c1" data-game="snake"><strong>🐍</strong><b>Snake</b><small>Swipe bilan boshqaring</small><em>PLAY →</em></button>
+    <button class="card c2" data-game="flappy"><strong>🪽</strong><b>Flappy</b><small>Rangli devorlardan o'ting</small><em>PLAY →</em></button>
+    <button class="card c3" data-game="memory"><strong>🧠</strong><b>Memory</b><small>Levelma-level yangi kartalar</small><em>PLAY →</em></button>
+    <button class="card c4" data-game="breakout"><strong>🧱</strong><b>Breakout</b><small>Level va fizikaga asoslangan</small><em>PLAY →</em></button>
+    <button class="card c5" data-game="2048"><strong>🔢</strong><b>2048</b><small>Silliq swipe boshqaruv</small><em>PLAY →</em></button>
+    <button class="card c6" data-game="tetris"><strong>🧩</strong><b>Tetris</b><small>Classic falling blocks</small><em>NEW →</em></button>
+    <button class="card c7" data-game="mines"><strong>💣</strong><b>Mines</b><small>Minalarni toping</small><em>NEW →</em></button>
+    <button class="card c8" data-game="color"><strong>🎨</strong><b>Color Rush</b><small>Rangni tez toping</small><em>NEW →</em></button>
   </div>
 </section>
 
 <section id="game" class="screen">
-  <div class="game-top">
+  <div class="gamebar">
     <button id="back" class="back">‹</button>
-    <div><span>ARCADE</span><b id="game-title">GAME</b></div>
-    <div class="game-score"><small>SCORE</small><b id="game-score">0</b></div>
+    <div><small>ARCADE</small><b id="title">GAME</b></div>
+    <div class="gamescore"><small>SCORE</small><b id="gamescore">0</b></div>
   </div>
-  <div id="game-area"></div>
+  <div id="gamebox"></div>
 </section>
-</main>
 </div>
+
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/phaser@3.90.0/dist/phaser.min.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
