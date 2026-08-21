@@ -139,7 +139,7 @@ function label(scene, text, x=16, y=14) {
 }
 
 /* ---------------- SNAKE ---------------- */
-games = {};
+const games = {};
 games.snake = () => {
   const st = current = {
     name: 'snake',
