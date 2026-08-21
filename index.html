@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Mixxed Save Arcade</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header>
+    <div>
+      <div class="brand">MIXXED SAVE</div>
+      <div class="sub">ARCADE</div>
+    </div>
+    <div class="pill" id="score">0 XP</div>
+  </header>
+
+  <main>
+    <section id="home" class="screen active">
+      <div class="hero">
+        <div class="hero-title">O'yin tanlang</div>
+        <div class="hero-sub">Tezkor mini-o'yinlar. Rekordni yangilang.</div>
+      </div>
+      <div class="grid">
+        <button class="game-card" data-game="snake"><span class="emoji">🐍</span><b>Snake</b><small>Klassik arcade</small></button>
+        <button class="game-card" data-game="flappy"><span class="emoji">🪽</span><b>Flappy</b><small>To'siqlardan o'ting</small></button>
+        <button class="game-card" data-game="memory"><span class="emoji">🧠</span><b>Memory</b><small>Juftliklarni toping</small></button>
+        <button class="game-card" data-game="breakout"><span class="emoji">🧱</span><b>Breakout</b><small>G'ishtlarni sindiring</small></button>
+        <button class="game-card" data-game="2048"><span class="emoji">🔢</span><b>2048</b><small>Sonlarni birlashtiring</small></button>
+        <button class="game-card" data-game="aim"><span class="emoji">🎯</span><b>Aim</b><small>Nishonga tez teging</small></button>
+      </div>
+    </section>
+
+    <section id="game" class="screen">
+      <div class="game-top">
+        <button id="back">←</button>
+        <div id="game-title">Game</div>
+        <div id="game-score">0</div>
+      </div>
+      <div id="game-area"></div>
+    </section>
+  </main>
+</div>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
